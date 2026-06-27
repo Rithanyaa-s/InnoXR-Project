@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnoXR Device Management Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<div class="hero">
+    <h2>Monitor 24 Devices Across India</h2>
+    <p>18 Active • 6 Offline • 12,540 Interactions</p>
+</div>
+<body>
+
+    <!-- LOGIN PAGE -->
+
+    <div id="login-page">
+        <div class="login-box">
+
+            <h1>InnoXR Dashboard</h1>
+
+            <input type="email" placeholder="Email">
+
+            <input type="password" placeholder="Password">
+
+            <button id="login-btn">Login</button>
+
+        </div>
+    </div>
+
+    <!-- DASHBOARD -->
+
+    <div id="dashboard-page" style="display:none;">
+
+        <header class="header">
+            <h1>InnoXR Device Dashboard</h1>
+            <p>Last Updated: 27 Jun 2026 | 8:55 PM</p>
+            <p>System Health: 95% Healthy</p>
+        </header>
+
+        <!-- NAVIGATION -->
+
+        <div class="nav-buttons">
+            <button>Devices</button>
+            <button>Analytics</button>
+            <button>Reports</button>
+        </div>
+
+        <!-- KPI CARDS -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h2>24</h2>
+                <p>Total Devices</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>18</h2>
+                <p>Active Devices</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>12,540</h2>
+                <p>Interactions</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>8</h2>
+                <p>Campaigns</p>
+            </div>
+
+        </div>
+
+        <!-- ALERTS -->
+
+        <div class="alert-box">
+            <h3>⚠ Active Alerts</h3>
+
+            <p>Device HoloInteract-002 is Offline</p>
+            <p>Summer Sale Campaign ending tomorrow</p>
+            <p>Interaction rate dropped by 12%</p>
+        </div>
+
+        <!-- SEARCH -->
+
+        <input
+        type="text"
+        class="search-box"
+        placeholder="Search Devices...">
+
+        <!-- DEVICE CARDS -->
+
+        <div class="device-container">
+
+            <div class="device-card">
+                <h3>HoloInteract-001</h3>
+                <p>📍 Chennai</p>
+                <span class="online">Online</span>
+                <p>Last Active: 2 mins ago</p>
+                <p>Campaign: Summer Sale</p>
+                <p>Health Score: 95%</p>
+            </div>
+
+            <div class="device-card">
+                <h3>HoloInteract-002</h3>
+                <p>📍 Bangalore</p>
+                <span class="offline">Offline</span>
+                <p>Last Active: 1 hour ago</p>
+                <p>Campaign: Electronics Expo</p>
+                <p>Health Score: 72%</p>
+            </div>
+
+            <div class="device-card">
+                <h3>HoloInteract-003</h3>
+                <p>📍 Hyderabad</p>
+                <span class="online">Online</span>
+                <p>Last Active: 5 mins ago</p>
+                <p>Campaign: New Launch</p>
+                <p>Health Score: 93%</p>
+            </div>
+
+            <div class="device-card">
+                <h3>HoloInteract-004</h3>
+                <p>📍 Mumbai</p>
+                <span class="online">Online</span>
+                <p>Last Active: 3 mins ago</p>
+                <p>Campaign: Summer Sale</p>
+                <p>Health Score: 98%</p>
+            </div>
+
+        </div>
+
+        <!-- AI INSIGHTS -->
+
+        <div class="insights">
+
+            <h3>🤖 AI Insights</h3>
+
+            <ul>
+                <li>Chennai generated 42% of total engagement.</li>
+                <li>Summer Sale campaign outperformed average by 25%.</li>
+                <li>HoloInteract-002 may require maintenance.</li>
+                <li>Active devices generate 30% higher interactions.</li>
+            </ul>
+
+        </div>
+
+        <!-- BUSINESS RECOMMENDATIONS -->
+
+        <div class="recommendations">
+
+            <h3>📈 Business Recommendations</h3>
+
+            <ol>
+                <li>Increase campaign investment in Chennai.</li>
+                <li>Resolve offline devices immediately.</li>
+                <li>Extend Summer Sale campaign.</li>
+                <li>Deploy more devices in high-performing locations.</li>
+                <li>Monitor interaction trends weekly.</li>
+            </ol>
+
+        </div>
+
+        <!-- ANALYTICS DASHBOARD -->
+
+        <div class="chart-section">
+            <h2>Device Status Analytics</h2>
+
+            <div class="chart-container">
+                <canvas id="deviceChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-section">
+            <h2>Campaign Performance</h2>
+
+            <div class="chart-container">
+                <canvas id="campaignChart"></canvas>
+            </div>
+        </div>
+
+        <div class="chart-section">
+            <h2>Weekly Interactions</h2>
+
+            <div class="chart-container">
+                <canvas id="interactionChart"></canvas>
+            </div>
+        </div>
+
+        <footer>
+    <p>                       Developed by Rithanya-S </p>
+</footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
